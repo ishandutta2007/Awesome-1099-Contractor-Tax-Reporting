@@ -2,34 +2,30 @@
   <img src="./assets/banner.svg" alt="Awesome 1099 Contractor Tax Reporting Banner" width="100%" />
 </p>
 
-# Awesome 1099 Contractor Tax Reporting [![Awesome](https://awesome.re)](https://awesome.re)
+# 🧾 Awesome 1099 Contractor Tax Reporting [![Awesome](https://awesome.re)](https://awesome.re)
 
-**The definitive curated directory of open-source 1099 contractor tax reporting software, self-hosted accounting ERPs, W-9 collection workflows, and IRS-authorized 1099-NEC / 1099-MISC / 1099-K e-filing platforms.**
+**The definitive curated directory of open-source 1099 contractor tax reporting software, self-hosted accounting ERPs, W-9 collection workflows, and IRS-authorized 1099-NEC / 1099-MISC / 1099-K e-filing platforms.** 🌟
 
-> Looking to automate independent contractor onboarding, Form W-9 / W-8BEN digital signatures, IRS TIN matching, and year-end 1099 e-filing without vendor lock-in? Compare top GitHub open-source accounting suites, plain-text ledgers, PDF tax form libraries, and commercial SaaS platforms—complete with live GitHub star counts, verified starting prices, and free-tier limits.
+> 💡 Looking to automate independent contractor onboarding, Form W-9 / W-8BEN digital signatures, IRS TIN matching, and year-end 1099 e-filing without vendor lock-in? Compare top GitHub open-source accounting suites, plain-text ledgers, PDF tax form libraries, and commercial SaaS platforms—complete with live GitHub star counts, verified starting prices, and free-tier limits.
 
-## Contents
+## 📑 Contents
 
-- [Open-Source Software](#open-source-software)
-  - [Full-Featured Accounting & ERP with Vendor/1099 Support](#full-featured-accounting--erp-with-vendor1099-support)
-  - [Invoicing, Expense & Contractor Payment Tracking](#invoicing-expense--contractor-payment-tracking)
-  - [Tax Calculation, PDF Generation & IRS E-File Libraries](#tax-calculation-pdf-generation--irs-e-file-libraries)
-  - [Plain-Text Accounting & Ledger Tools](#plain-text-accounting--ledger-tools)
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-- [1099 Compliance Checklist & Software Selection Guide](#1099-compliance-checklist--software-selection-guide)
-- [Contributing](#contributing)
-- [License](#license)
-
-
+- [🧰 Open-Source Software](#-open-source-software)
+  - [🏢 Full-Featured Accounting & ERP with Vendor/1099 Support](#-full-featured-accounting--erp-with-vendor1099-support)
+  - [💳 Invoicing, Expense & Contractor Payment Tracking](#-invoicing-expense--contractor-payment-tracking)
+  - [🧮 Tax Calculation, PDF Generation & IRS E-File Libraries](#-tax-calculation-pdf-generation--irs-e-file-libraries)
+  - [📒 Plain-Text Accounting & Ledger Tools](#-plain-text-accounting--ledger-tools)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🚀 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [✅ 1099 Compliance Checklist & Software Selection Guide](#-1099-compliance-checklist--software-selection-guide)
+- [🤝 Contributing](#-contributing)
+- [📜 License](#-license)
 
 ---
 
+## 🧰 Open-Source Software
 
-
-## Open-Source Software
-
-### Full-Featured Accounting & ERP with Vendor/1099 Support
+### 🏢 Full-Featured Accounting & ERP with Vendor/1099 Support
 
 * [Odoo](https://odoo.com) [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Open-source ERP and accounting suite featuring native US localization modules for vendor bills, 1099-NEC/1099-MISC tracking, and tax reporting. ([Source Code](https://github.com/odoo/odoo))
 * [ERPNext](https://erpnext.com) [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) - Full-featured open-source ERP with supplier management, expense tracking, and customizable tax withholding and year-end contractor reporting. ([Source Code](https://github.com/frappe/erpnext))
@@ -45,7 +41,7 @@
 * [Tryton](https://tryton.org) [![GitHub Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers) - Three-tier high-level general-purpose application platform with comprehensive accounting and supplier invoice modules. ([Source Code](https://github.com/tryton/tryton))
 * [FrontAccounting](https://frontaccounting.com) [![GitHub Stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers) - Web-based double-entry accounting and ERP system supporting supplier ledgers, purchase orders, and 1099 vendor reporting. ([Source Code](https://github.com/FrontAccountingERP/FA))
 
-### Invoicing, Expense & Contractor Payment Tracking
+### 💳 Invoicing, Expense & Contractor Payment Tracking
 
 * [Actual Budget](https://actualbudget.org) [![GitHub Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) - Local-first personal and small-business finance tool useful for categorizing deductible contractor expenses. ([Source Code](https://github.com/actualbudget/actual))
 * [Firefly III](https://firefly-iii.org) [![GitHub Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) - Self-hosted personal and small-business finances manager capable of tagging and exporting contractor disbursements for year-end tax prep. ([Source Code](https://github.com/firefly-iii/firefly-iii))
@@ -63,7 +59,7 @@
 * [SolidInvoice](https://solidinvoice.co) [![GitHub Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) - Simple, open-source invoicing and client/vendor financial management application built on Symfony. ([Source Code](https://github.com/SolidInvoice/SolidInvoice))
 * [Monetr](https://monetr.app) [![GitHub Stars](https://img.shields.io/github/stars/monetr/monetr?style=social&color=white)](https://github.com/monetr/monetr/stargazers) - Open-source personal and contractor budgeting/expense allocation tool with bank synchronization. ([Source Code](https://github.com/monetr/monetr))
 
-### Tax Calculation, PDF Generation & IRS E-File Libraries
+### 🧮 Tax Calculation, PDF Generation & IRS E-File Libraries
 
 * [DocuSeal](https://docuseal.co) [![GitHub Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers) - Open-source document signing and form-filling platform for automating W-9 onboarding and PDF generation. ([Source Code](https://github.com/docusealco/docuseal))
 * [Documenso](https://documenso.com) [![GitHub Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers) - Open-source DocuSign alternative ideal for collecting digitally signed Form W-9s from contractors. ([Source Code](https://github.com/documenso/documenso))
@@ -78,7 +74,7 @@
 * [pdftk](https://gitlab.com/pdftk-java/pdftk) [![GitHub Stars](https://img.shields.io/github/stars/robinhouston/pdftk?style=social&color=white)](https://github.com/robinhouston/pdftk/stargazers) - Command-line tool for filling FDF/XFDF form data directly into official IRS 1099 and W-9 PDF templates. ([Source Code](https://gitlab.com/pdftk-java/pdftk))
 * [OpenTaxSolver](https://opentaxsolver.sourceforge.net) [![GitHub Stars](https://img.shields.io/github/stars/robertdigital/OpenTaxSolver?style=social&color=white)](https://github.com/robertdigital/OpenTaxSolver/stargazers) - Free, safe, and open-source program for calculating US Federal and State tax forms and schedules. ([Source Code](https://sourceforge.net/projects/opentaxsolver/))
 
-### Plain-Text Accounting & Ledger Tools
+### 📒 Plain-Text Accounting & Ledger Tools
 
 * [Beancount](https://beancount.github.io) [![GitHub Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) - Double-entry bookkeeping computer language that lets you define financial transactions in text files and query contractor payouts via SQL-like syntax. ([Source Code](https://github.com/beancount/beancount))
 * [Ledger](https://ledger-cli.org) [![GitHub Stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) - Powerful double-entry accounting system accessed from the UNIX command-line for querying annual contractor totals. ([Source Code](https://github.com/ledger/ledger))
@@ -92,13 +88,13 @@
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global tax management and compliance software sector is estimated at **$20B–$25B** (projected to grow at ~10%–11% CAGR toward $50B+ over the next decade), with US 1099/W-9 contractor reporting emerging as a fast-expanding sub-segment fueled by remote/freelance hiring and lower IRS e-file thresholds. Market structure is **hybrid rather than winner-take-all**: broad accounting, payroll, and EOR workflows are **concentrated** among large ecosystems (Intuit, Stripe, Gusto, Deel, Rippling, Avalara), whereas standalone 1099 e-filing, W-9 automation, and TIN-matching remain **highly fragmented** across specialized point solutions.
 
-## SaaS / Hosted Platforms
+## 🚀 SaaS / Hosted Platforms
 
-| Platform | Description | Company Size (Annual Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| 🏷 Platform | 📝 Description | 📈 Company Size (Annual Revenue / Valuation) | 💵 Pricing (Starting Tier) | 🎁 Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
 | [QuickBooks Online](https://intuit.com) | Cloud accounting software featuring built-in contractor portals, W-9 collection, and direct 1099 e-filing. | **$21.45B** FY26 revenue *(Intuit; ~$74B market cap)* | **$38/month** (*Simple Start*, 1 user + 2 accountant seats; add-on Payroll Core $50/mo + $6/contractor/mo). | **30-day free trial** on Simple Start (card required; auto-bills day 31; covers base subscription for 1 user, excludes payroll/add-on fees). |
 | [Stripe Express](https://stripe.com) | Managed tax reporting solution for platforms and marketplaces to collect W-9s and deliver/e-file 1099-NEC and 1099-K forms. | **~$6.8B** est. annual revenue *(Stripe; $159B valuation)* | **$2/active connected account/month** + **$2.99/1099 IRS e-file**, $1.49/state e-file, $2.99/paper mail ($0 e-delivery). | **Forever-free Stripe account & test mode**: **$0/month for inactive connected accounts** (only billed $2/mo in months a payout occurs; unlimited sandbox testing). |
@@ -120,19 +116,19 @@ The global tax management and compliance software sector is estimated at **$20B�
 
 ---
 
-## 1099 Compliance Checklist & Software Selection Guide
+## ✅ 1099 Compliance Checklist & Software Selection Guide
 
-- **Form W-9 & W-8 Collection:** Use open-source e-signature tools (*DocuSeal*, *Documenso*) or automated vendor portals (*Track1099*, *Tax1099*, *Tipalti*) before issuing your first contractor payout.
-- **Ledger & Payout Threshold Tracking:** Maintain clean per-vendor disbursement totals using an open-source ERP (*Odoo*, *ERPNext*), self-hosted invoicing (*Invoice Ninja*, *Midday*), or plain-text accounting (*Beancount*, *Ledger*, *hledger*) to flag contractors crossing IRS reporting thresholds.
-- **TIN Matching & IRS E-Filing (IRIS / FIRE):** For direct federal and state 1099-NEC, 1099-MISC, and 1099-K transmission, pair your open-source ledger exports with an IRS-authorized e-file provider (*Track1099*, *Tax1099*, *Yearli*, *efile4Biz*, *Stripe Express*) or the official IRS IRIS portal.
-- **PDF Generation & Archiving:** When building custom recipient statements or pre-filled W-9/1099 PDFs, embed programmatic form-filling libraries such as *pdf-lib* (JavaScript), *pypdf* / *WeasyPrint* (Python), or *pdftk* (CLI).
+- 📝 **Form W-9 & W-8 Collection:** Use open-source e-signature tools (*DocuSeal*, *Documenso*) or automated vendor portals (*Track1099*, *Tax1099*, *Tipalti*) before issuing your first contractor payout.
+- 📒 **Ledger & Payout Threshold Tracking:** Maintain clean per-vendor disbursement totals using an open-source ERP (*Odoo*, *ERPNext*), self-hosted invoicing (*Invoice Ninja*, *Midday*), or plain-text accounting (*Beancount*, *Ledger*, *hledger*) to flag contractors crossing IRS reporting thresholds.
+- 🏛 **TIN Matching & IRS E-Filing (IRIS / FIRE):** For direct federal and state 1099-NEC, 1099-MISC, and 1099-K transmission, pair your open-source ledger exports with an IRS-authorized e-file provider (*Track1099*, *Tax1099*, *Yearli*, *efile4Biz*, *Stripe Express*) or the official IRS IRIS portal.
+- 📄 **PDF Generation & Archiving:** When building custom recipient statements or pre-filled W-9/1099 PDFs, embed programmatic form-filling libraries such as *pdf-lib* (JavaScript), *pypdf* / *WeasyPrint* (Python), or *pdftk* (CLI).
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 Contributions are welcome! Please ensure any added open-source repository or SaaS platform is actively maintained, directly supports 1099 contractor accounting, W-9 onboarding, invoicing, or tax filing workflows, and includes verified links, star badges, or pricing details.
 
-## License
+## 📜 License
 
 This repository is licensed under the [MIT License](./LICENSE).
