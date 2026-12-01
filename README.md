@@ -132,37 +132,23 @@ A curated list of the best open-source 1099 contractor tax reporting tools, self
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Track1099 (Avalara)](https://track1099.com) - Cloud-based IRS-approved e-file platform for 1099-NEC, 1099-MISC, W-2, and automated W-9 collection with TIN matching.
-
-* [Tax1099](https://tax1099.com) - IRS-authorized digital tax reporting platform supporting 40+ federal and state forms, bulk uploads, and accounting integrations.
-
-* [QuickBooks Online](https://intuit.com) - Cloud accounting software featuring built-in contractor portals, W-9 collection, and direct 1099 e-filing.
-
-* [Xero](https://xero.com) - Cloud-based accounting software for small businesses with 1099 vendor tracking and direct integration with Track1099 and Tax1099.
-
-* [Gusto](https://gusto.com) - Cloud payroll, benefits, and contractor management platform offering unlimited contractor payments and automated 1099-NEC filing.
-
-* [Rippling](https://rippling.com) - Unified workforce management platform automating global contractor onboarding, payments, and US 1099 tax compliance.
-
-* [BILL (Bill.com)](https://bill.com) - Cloud financial operations platform automating accounts payable, W-9 capture, and 1099 e-filing.
-
-* [Tipalti](https://tipalti.com) - End-to-end payables automation platform featuring KPMG-approved tax compliance engines, W-9/W-8 validation, and 1099/1042-S reporting.
-
-* [Avalara 1099 & W-9](https://avalara.com) - Automated tax compliance suite for collecting vendor tax forms, validating TINs, and e-filing 1099 returns.
-
-* [FreshBooks](https://freshbooks.com) - Cloud invoicing and accounting software with contractor expense tracking and year-end 1099 reporting tools.
-
-* [Deel](https://deel.com) - Global payroll and contractor compliance platform automating localized contracts, W-9 collection, and 1099 tax filings.
-
-* [Remote](https://remote.com) - Global HR and contractor management solution providing automated compliance, invoicing, and 1099 reporting for US contractors.
-
-* [Stripe Express](https://stripe.com) - Managed tax reporting solution for platforms and marketplaces to collect W-9s and deliver/e-file 1099-NEC and 1099-K forms.
-
-* [Yearli (Greatland)](https://yearli.com) - Dedicated W-2 and 1099 reporting software and cloud service for federal, state, and recipient form delivery.
-
-* [efile4Biz](https://efile4biz.com) - Online service for filing 1099, W-2, and ACA forms directly with the IRS and SSA.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| [Track1099 (Avalara)](https://track1099.com) | Cloud-based IRS-approved e-file platform for 1099-NEC, 1099-MISC, W-2, and automated W-9 collection with TIN matching. | **$3.10/form** (first 15 federal e-files; drops to $1.30/form at volume); state e-file $1.49/form; postal mail $1.84–$2.89/form; TIN match $0.45/lookup. | **Forever-free account setup**: unlimited payer/recipient creation, W-9 collection & draft 1099 prep; pay only upon final e-file submission. |
+| [Tax1099](https://tax1099.com) | IRS-authorized digital tax reporting platform supporting 40+ federal and state forms, bulk uploads, and accounting integrations. | **$2.99/form** (1–20 forms on pay-as-you-go Essential); optional **eFile Plus** $249/year or **Enterprise** $349/year. | **Forever-free Essential tier**: $0/month subscription for 1 user with unlimited data imports & draft prep; pay only per submitted form. |
+| [QuickBooks Online](https://intuit.com) | Cloud accounting software featuring built-in contractor portals, W-9 collection, and direct 1099 e-filing. | **$38/month** (*Simple Start*, 1 user + 2 accountant seats; add-on Payroll Core $50/mo + $6/contractor/mo). | **30-day free trial** on Simple Start (card required; auto-bills day 31; covers base subscription for 1 user, excludes payroll/add-on fees). |
+| [Xero](https://xero.com) | Cloud-based accounting software for small businesses with 1099 vendor tracking and direct integration with Track1099 and Tax1099. | **$27/month** (*Early* plan, unlimited users). | **30-day free trial** (no credit card required; full feature access for 30 days; paid Early tier caps at 20 invoices/quotes and 5 bills/month). |
+| [Gusto](https://gusto.com) | Cloud payroll, benefits, and contractor management platform offering unlimited contractor payments and automated 1099-NEC filing. | **$35/month base + $6/contractor/month** (*Contractor Only*; *Simple* employee payroll starts at $49/mo + $6/person/mo). | **Forever-free account setup & onboarding**: $0/month with no time limit until your first payout/payroll run; pay only in months contractors are paid. |
+| [Rippling](https://rippling.com) | Unified workforce management platform automating global contractor onboarding, payments, and US 1099 tax compliance. | **$35/month base + $8/employee/month** (core HR platform; Payroll/1099 & Spend modules billed as add-ons). | **0-day self-serve trial** (sales-guided demo only); **6-month free access** promotional program for eligible US venture-backed startups. |
+| [BILL (Bill.com)](https://bill.com) | Cloud financial operations platform automating accounts payable, W-9 capture, and 1099 e-filing. | **$49/user/month** (*AP/AR Essentials*, plus ~$0.59/ACH or $1.99/check); **BILL Spend & Expense** at $0/user/month. | **30-day risk-free trial** on AP/AR Essentials (full AP/AR & 1099 workflow trial); **forever-free $0/user tier** for BILL Spend & Expense. |
+| [Tipalti](https://tipalti.com) | End-to-end payables automation platform featuring KPMG-approved tax compliance engines, W-9/W-8 validation, and 1099/1042-S reporting. | **$99/month** (*Select* AP automation) or **$249/month** (global mass-pay automation), excluding FX/transaction fees. | **0-day self-serve trial** (no public free tier; evaluated via scheduled sales demo and custom-scoped sandbox pilot). |
+| [Avalara 1099 & W-9](https://avalara.com) | Automated tax compliance suite for collecting vendor tax forms, validating TINs, and e-filing 1099 returns. | **$3.10/form** (pay-as-you-go 1099 e-filing); broader Avalara Core Compliance starts at **$79/state/month** (3-state minimum). | **Forever-free 1099 & W-9 account** for W-9 collection & form prep (pay per filed form); **90-day developer trial** for AvaTax API (capped at 1,000 transactions). |
+| [FreshBooks](https://freshbooks.com) | Cloud invoicing and accounting software with contractor expense tracking and year-end 1099 reporting tools. | **$23/month** (*Lite* plan; 10% savings when billed annually). | **30-day free trial** (no credit card required; full trial access; paid Lite tier is capped at 5 billable clients). |
+| [Deel](https://deel.com) | Global payroll and contractor compliance platform automating localized contracts, W-9 collection, and 1099 tax filings. | **$49/active contractor/month** (*Contractor Management*); *Contractor of Record* $325/mo; *EOR* $599/employee/mo. | **Forever-free Deel HR tier** for unlimited direct employees (org charts, time-off, docs); **0-day free trial** on paid Contractor/EOR modules. |
+| [Remote](https://remote.com) | Global HR and contractor management solution providing automated compliance, invoicing, and 1099 reporting for US contractors. | **$29/billable contractor/month** (*Standard Contractor Management*); *Plus* $99/mo; *EOR* $599/employee/mo. | **Forever-free Remote HRIS tier** for unlimited direct employees (onboarding, docs, time-off); **0-day free trial** on paid Contractor/EOR tiers. |
+| [Stripe Express](https://stripe.com) | Managed tax reporting solution for platforms and marketplaces to collect W-9s and deliver/e-file 1099-NEC and 1099-K forms. | **$2/active connected account/month** + **$2.99/1099 IRS e-file**, $1.49/state e-file, $2.99/paper mail ($0 e-delivery). | **Forever-free Stripe account & test mode**: **$0/month for inactive connected accounts** (only billed $2/mo in months a payout occurs; unlimited sandbox testing). |
+| [Yearli (Greatland)](https://yearli.com) | Dedicated W-2 and 1099 reporting software and cloud service for federal, state, and recipient form delivery. | **$0/year base (pay-per-form)** on *Core*; *Performance* **$129/year** + filing fees; *Premier* **$799/year** + filing fees. | **Forever-free Core tier**: $0 base subscription allowing unlimited payer setup & form entry; pay only upon final federal/state/recipient filing. |
+| [efile4Biz](https://efile4biz.com) | Online service for filing 1099, W-2, and ACA forms directly with the IRS and SSA. | **$1.50–$5.25/form** (volume-tiered full-service e-file, print & mail); optional *Plus* **$149/year** or *Premium* **$399/year**. | **Forever-free account & form drafting**: no credit card required to add payers and draft 1099/W-2 forms; pay only at checkout to submit filings. |
 
 
 
