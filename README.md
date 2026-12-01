@@ -42,89 +42,62 @@ A curated list of the best open-source 1099 contractor tax reporting tools, self
 
 ## Open-Source Software
 
-
-
 ### Full-Featured Accounting & ERP with Vendor/1099 Support
 
-
-
-* [Odoo](https://odoo.com) - Open-source ERP and accounting suite featuring native US localization modules for vendor bills, 1099-NEC/1099-MISC tracking, and tax reporting. ([Source Code](https://github.com))
-
-* [ERPNext](https://erpnext.com) - Full-featured open-source ERP with supplier management, expense tracking, and customizable tax withholding and year-end contractor reporting. ([Source Code](https://github.com))
-
-* [GnuCash](https://gnucash.org) - Personal and small-business double-entry accounting software supporting vendor tracking, bill management, and tax schedule report generation. ([Source Code](https://github.com))
-
-* [Akaunting](https://akaunting.com) - Free, open-source online accounting software designed for small businesses to track vendor expenses, bills, and annual contractor payouts. ([Source Code](https://github.com))
-
-* [Dolibarr](https://dolibarr.org) - Modern open-source ERP & CRM for managing suppliers, third-party contractor invoices, payments, and accounting exports. ([Source Code](https://github.com))
-
-* [FrontAccounting](https://frontaccounting.com) - Web-based double-entry accounting and ERP system supporting supplier ledgers, purchase orders, and 1099 vendor reporting. ([Source Code](https://github.com))
-
-* [LedgerSMB](https://ledgersmb.org) - Open-source double-entry accounting and ERP system with PostgreSQL backend, vendor management, and customizable tax reports. ([Source Code](https://github.com))
-
-* [iDempiere](https://idempiere.org) - Open-source ERP/CRM/SCM business suite with built-in US 1099 vendor tracking and print format generation. ([Source Code](https://github.com))
-
-* [Apache OFBiz](https://apache.org) - Open-source enterprise automation software suite including general ledger, accounts payable, and supplier tax reporting. ([Source Code](https://github.com))
-
-* [Tryton](https://tryton.org) - Three-tier high-level general-purpose application platform with comprehensive accounting and supplier invoice modules. ([Source Code](https://github.com))
-
-
+* [Odoo](https://odoo.com) [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Open-source ERP and accounting suite featuring native US localization modules for vendor bills, 1099-NEC/1099-MISC tracking, and tax reporting. ([Source Code](https://github.com/odoo/odoo))
+* [ERPNext](https://erpnext.com) [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) - Full-featured open-source ERP with supplier management, expense tracking, and customizable tax withholding and year-end contractor reporting. ([Source Code](https://github.com/frappe/erpnext))
+* [Akaunting](https://akaunting.com) [![GitHub Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) - Free, open-source online accounting software designed for small businesses to track vendor expenses, bills, and annual contractor payouts. ([Source Code](https://github.com/akaunting/akaunting))
+* [IDURAR ERP CRM](https://idurarapp.com) [![GitHub Stars](https://img.shields.io/github/stars/idurar/idurar-erp-crm?style=social&color=white)](https://github.com/idurar/idurar-erp-crm/stargazers) - Open-source Node.js and React ERP/CRM suite with invoice management, payment tracking, and supplier expense workflows. ([Source Code](https://github.com/idurar/idurar-erp-crm))
+* [Ever Gauzy](https://gauzy.co) [![GitHub Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers) - Open-source business management platform (ERP/CRM/HRM) tailored for managing contractors, time-tracking payouts, and invoicing. ([Source Code](https://github.com/ever-co/ever-gauzy))
+* [Dolibarr](https://dolibarr.org) [![GitHub Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) - Modern open-source ERP & CRM for managing suppliers, third-party contractor invoices, payments, and accounting exports. ([Source Code](https://github.com/Dolibarr/dolibarr))
+* [Frappe Books](https://frappebooks.com) [![GitHub Stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers) - Free, offline-first double-entry accounting desktop application with vendor invoicing, ledgers, and tax summary reports. ([Source Code](https://github.com/frappe/books))
+* [GnuCash](https://gnucash.org) [![GitHub Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) - Personal and small-business double-entry accounting software supporting vendor tracking, bill management, and tax schedule report generation. ([Source Code](https://github.com/Gnucash/gnucash))
+* [Apache OFBiz](https://ofbiz.apache.org) [![GitHub Stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers) - Open-source enterprise automation software suite including general ledger, accounts payable, and supplier tax reporting. ([Source Code](https://github.com/apache/ofbiz-framework))
+* [iDempiere](https://idempiere.org) [![GitHub Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers) - Open-source ERP/CRM/SCM business suite with built-in US 1099 vendor tracking and print format generation. ([Source Code](https://github.com/idempiere/idempiere))
+* [LedgerSMB](https://ledgersmb.org) [![GitHub Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers) - Open-source double-entry accounting and ERP system with PostgreSQL backend, vendor management, and customizable tax reports. ([Source Code](https://github.com/ledgersmb/LedgerSMB))
+* [Tryton](https://tryton.org) [![GitHub Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers) - Three-tier high-level general-purpose application platform with comprehensive accounting and supplier invoice modules. ([Source Code](https://github.com/tryton/tryton))
+* [FrontAccounting](https://frontaccounting.com) [![GitHub Stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers) - Web-based double-entry accounting and ERP system supporting supplier ledgers, purchase orders, and 1099 vendor reporting. ([Source Code](https://github.com/FrontAccountingERP/FA))
 
 ### Invoicing, Expense & Contractor Payment Tracking
 
-
-
-* [Invoice Ninja](https://invoiceninja.com) - Open-source invoicing, expense, and vendor payment tracking platform with self-hosted Docker deployment options. ([Source Code](https://github.com))
-
-* [Crater](https://craterapp.com) - Open-source invoicing and expense tracking app for freelancers and small businesses to categorize contractor payouts. ([Source Code](https://github.com))
-
-* [Kimai](https://kimai.org) - Web-based multi-user time-tracking application ideal for tracking billable hours and payouts for external contractors. ([Source Code](https://github.com))
-
-* [SolidInvoice](https://solidinvoice.co) - Simple, open-source invoicing and client/vendor financial management application built on Symfony. ([Source Code](https://github.com))
-
-* [BigCapital](https://bigcapital.ly) - Open-source core accounting and financial reporting software built for fast-growing businesses to track expenses and vendor bills. ([Source Code](https://github.com))
-
-* [Firefly III](https://firefly-iii.org) - Self-hosted personal and small-business finances manager capable of tagging and exporting contractor disbursements for year-end tax prep. ([Source Code](https://github.com))
-
-* [Monetr](https://monetr.app) - Open-source personal and contractor budgeting/expense allocation tool with bank synchronization. ([Source Code](https://github.com))
-
-* [Actual Budget](https://actualbudget.org) - Local-first personal and small-business finance tool useful for categorizing deductible contractor expenses. ([Source Code](https://github.com))
-
-
+* [Actual Budget](https://actualbudget.org) [![GitHub Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) - Local-first personal and small-business finance tool useful for categorizing deductible contractor expenses. ([Source Code](https://github.com/actualbudget/actual))
+* [Firefly III](https://firefly-iii.org) [![GitHub Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) - Self-hosted personal and small-business finances manager capable of tagging and exporting contractor disbursements for year-end tax prep. ([Source Code](https://github.com/firefly-iii/firefly-iii))
+* [Midday](https://midday.ai) [![GitHub Stars](https://img.shields.io/github/stars/midday-ai/midday?style=social&color=white)](https://github.com/midday-ai/midday/stargazers) - Open-source financial OS for freelancers and contractors featuring invoicing, time tracking, receipt reconciliation, and accountant-ready exports. ([Source Code](https://github.com/midday-ai/midday))
+* [Lago](https://getlago.com) [![GitHub Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers) - Open-source metering and usage-based billing API for automating recurring contractor payouts, tax rates, and invoice generation. ([Source Code](https://github.com/getlago/lago))
+* [Invoice Ninja](https://invoiceninja.com) [![GitHub Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) - Open-source invoicing, expense, and vendor payment tracking platform with self-hosted Docker deployment options. ([Source Code](https://github.com/invoiceninja/invoiceninja))
+* [Crater](https://craterapp.com) [![GitHub Stars](https://img.shields.io/github/stars/crater-invoice-inc/crater?style=social&color=white)](https://github.com/crater-invoice-inc/crater/stargazers) - Open-source invoicing and expense tracking app for freelancers and small businesses to categorize contractor payouts. ([Source Code](https://github.com/crater-invoice-inc/crater))
+* [TaxHacker](https://github.com/vas3k/TaxHacker) [![GitHub Stars](https://img.shields.io/github/stars/vas3k/TaxHacker?style=social&color=white)](https://github.com/vas3k/TaxHacker/stargazers) - Self-hosted AI accounting app using LLMs to parse receipts, categorize contractor invoices, and prepare year-end tax summaries. ([Source Code](https://github.com/vas3k/TaxHacker))
+* [Invoify](https://github.com/al1abb/invoify) [![GitHub Stars](https://img.shields.io/github/stars/al1abb/invoify?style=social&color=white)](https://github.com/al1abb/invoify/stargazers) - Modern open-source invoice generator built with Next.js and TypeScript for creating and exporting contractor billing records. ([Source Code](https://github.com/al1abb/invoify))
+* [Kill Bill](https://killbill.io) [![GitHub Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers) - Open-source subscription billing and payment platform supporting tax plugin integrations and multi-vendor payout tracking. ([Source Code](https://github.com/killbill/killbill))
+* [Manta](https://github.com/hql287/Manta) [![GitHub Stars](https://img.shields.io/github/stars/hql287/Manta?style=social&color=white)](https://github.com/hql287/Manta/stargazers) - Cross-platform desktop invoicing application with customizable PDF templates for independent contractors. ([Source Code](https://github.com/hql287/Manta))
+* [Kimai](https://kimai.org) [![GitHub Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) - Web-based multi-user time-tracking application ideal for tracking billable hours and payouts for external contractors. ([Source Code](https://github.com/kimai/kimai))
+* [BigCapital](https://bigcapital.ly) [![GitHub Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) - Open-source core accounting and financial reporting software built for fast-growing businesses to track expenses and vendor bills. ([Source Code](https://github.com/bigcapitalhq/bigcapital))
+* [InvoicePlane](https://invoiceplane.com) [![GitHub Stars](https://img.shields.io/github/stars/InvoicePlane/InvoicePlane?style=social&color=white)](https://github.com/InvoicePlane/InvoicePlane/stargazers) - Self-hosted open-source application for managing quotes, contractor invoices, clients, and payment histories. ([Source Code](https://github.com/InvoicePlane/InvoicePlane))
+* [SolidInvoice](https://solidinvoice.co) [![GitHub Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) - Simple, open-source invoicing and client/vendor financial management application built on Symfony. ([Source Code](https://github.com/SolidInvoice/SolidInvoice))
+* [Monetr](https://monetr.app) [![GitHub Stars](https://img.shields.io/github/stars/monetr/monetr?style=social&color=white)](https://github.com/monetr/monetr/stargazers) - Open-source personal and contractor budgeting/expense allocation tool with bank synchronization. ([Source Code](https://github.com/monetr/monetr))
 
 ### Tax Calculation, PDF Generation & IRS E-File Libraries
 
-
-
-* [OpenTaxSolver](http://sourceforge.net) - Free, safe, and open-source program for calculating US Federal and State tax forms and schedules. ([Source Code](https://sourceforge.net))
-
-* [PolicyEngine US](https://github.com) - Open-source microsimulation model of the US federal and state tax and benefit system.
-
-* [Tax-Calculator](https://github.com) - Open-source US federal individual income and payroll tax microsimulation model.
-
-* [pdf-lib](https://github.com) - JavaScript library for programmatically filling official IRS W-9, 1099-NEC, and 1099-MISC PDF forms.
-
-* [pdftk](https://gitlab.com) - Command-line tool for filling FDF/XFDF form data directly into official IRS 1099 and W-9 PDF templates.
-
-* [ReportLab](https://reportlab.com) - Open-source Python library for generating compliant tax summary statements and printable 1099 recipient copies. ([Source Code](https://github.com))
-
-* [Documenso](https://documenso.com) - Open-source DocuSign alternative ideal for collecting digitally signed Form W-9s from contractors. ([Source Code](https://github.com))
-
-* [DocuSeal](https://docuseal.co) - Open-source document signing and form-filling platform for automating W-9 onboarding and PDF generation. ([Source Code](https://github.com))
-
-
+* [DocuSeal](https://docuseal.co) [![GitHub Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers) - Open-source document signing and form-filling platform for automating W-9 onboarding and PDF generation. ([Source Code](https://github.com/docusealco/docuseal))
+* [Documenso](https://documenso.com) [![GitHub Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers) - Open-source DocuSign alternative ideal for collecting digitally signed Form W-9s from contractors. ([Source Code](https://github.com/documenso/documenso))
+* [pypdf](https://pypdf.readthedocs.io) [![GitHub Stars](https://img.shields.io/github/stars/py-pdf/pypdf?style=social&color=white)](https://github.com/py-pdf/pypdf/stargazers) - Pure-Python PDF library for programmatically reading, merging, and populating IRS Form W-9 and 1099 PDF templates. ([Source Code](https://github.com/py-pdf/pypdf))
+* [WeasyPrint](https://weasyprint.org) [![GitHub Stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers) - Open-source HTML/CSS-to-PDF rendering engine for generating print-ready 1099 recipient statements and annual payout summaries. ([Source Code](https://github.com/Kozea/WeasyPrint))
+* [pdf-lib](https://pdf-lib.js.org) [![GitHub Stars](https://img.shields.io/github/stars/Hopding/pdf-lib?style=social&color=white)](https://github.com/Hopding/pdf-lib/stargazers) - JavaScript library for programmatically filling official IRS W-9, 1099-NEC, and 1099-MISC PDF forms. ([Source Code](https://github.com/Hopding/pdf-lib))
+* [UsTaxes](https://ustaxes.org) [![GitHub Stars](https://img.shields.io/github/stars/ustaxes/UsTaxes?style=social&color=white)](https://github.com/ustaxes/UsTaxes/stargazers) - Open-source US federal and state income tax preparation web app supporting Schedule C and 1099 form workflows. ([Source Code](https://github.com/ustaxes/UsTaxes))
+* [Tax-Calculator](https://pslmodels.org) [![GitHub Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers) - Open-source US federal individual income and payroll tax microsimulation model. ([Source Code](https://github.com/PSLmodels/Tax-Calculator))
+* [PolicyEngine US](https://policyengine.org) [![GitHub Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white)](https://github.com/PolicyEngine/policyengine-us/stargazers) - Open-source microsimulation model of the US federal and state tax and benefit system. ([Source Code](https://github.com/PolicyEngine/policyengine-us))
+* [OpenTax](https://github.com/filedcom/opentax) [![GitHub Stars](https://img.shields.io/github/stars/filedcom/opentax?style=social&color=white)](https://github.com/filedcom/opentax/stargazers) - Open-source US tax rules engine and calculation toolkit inspired by OpenTaxSolver for automated tax workflows. ([Source Code](https://github.com/filedcom/opentax))
+* [ReportLab](https://reportlab.com) [![GitHub Stars](https://img.shields.io/github/stars/MrBitBucket/reportlab-mirror?style=social&color=white)](https://github.com/MrBitBucket/reportlab-mirror/stargazers) - Open-source Python library for generating compliant tax summary statements and printable 1099 recipient copies. ([Source Code](https://github.com/MrBitBucket/reportlab-mirror))
+* [pdftk](https://gitlab.com/pdftk-java/pdftk) [![GitHub Stars](https://img.shields.io/github/stars/robinhouston/pdftk?style=social&color=white)](https://github.com/robinhouston/pdftk/stargazers) - Command-line tool for filling FDF/XFDF form data directly into official IRS 1099 and W-9 PDF templates. ([Source Code](https://gitlab.com/pdftk-java/pdftk))
+* [OpenTaxSolver](https://opentaxsolver.sourceforge.net) [![GitHub Stars](https://img.shields.io/github/stars/robertdigital/OpenTaxSolver?style=social&color=white)](https://github.com/robertdigital/OpenTaxSolver/stargazers) - Free, safe, and open-source program for calculating US Federal and State tax forms and schedules. ([Source Code](https://sourceforge.net/projects/opentaxsolver/))
 
 ### Plain-Text Accounting & Ledger Tools
 
-
-
-* [Ledger](https://ledger-cli.org) - Powerful double-entry accounting system accessed from the UNIX command-line for querying annual contractor totals. ([Source Code](https://github.com))
-
-* [hledger](https://hledger.org) - Robust, cross-platform plain-text accounting tool capable of generating instant per-vendor 1099 payout summaries. ([Source Code](https://github.com))
-
-* [Beancount](https://github.io) - Double-entry bookkeeping computer language that lets you define financial transactions in text files and query contractor payouts via SQL-like syntax. ([Source Code](https://github.com))
-
-* [Fava](https://github.iofava/) - Web interface for Beancount providing visual reports and filterable vendor expense breakdowns. ([Source Code](https://github.com))
+* [Beancount](https://beancount.github.io) [![GitHub Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers) - Double-entry bookkeeping computer language that lets you define financial transactions in text files and query contractor payouts via SQL-like syntax. ([Source Code](https://github.com/beancount/beancount))
+* [Ledger](https://ledger-cli.org) [![GitHub Stars](https://img.shields.io/github/stars/ledger/ledger?style=social&color=white)](https://github.com/ledger/ledger/stargazers) - Powerful double-entry accounting system accessed from the UNIX command-line for querying annual contractor totals. ([Source Code](https://github.com/ledger/ledger))
+* [hledger](https://hledger.org) [![GitHub Stars](https://img.shields.io/github/stars/hledgerorg/hledger?style=social&color=white)](https://github.com/hledgerorg/hledger/stargazers) - Robust, cross-platform plain-text accounting tool capable of generating instant per-vendor 1099 payout summaries. ([Source Code](https://github.com/hledgerorg/hledger))
+* [Fava](https://beancount.github.io/fava/) [![GitHub Stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers) - Web interface for Beancount providing visual reports and filterable vendor expense breakdowns. ([Source Code](https://github.com/beancount/fava))
+* [Formance Ledger](https://formance.com) [![GitHub Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers) - Open-source programmable financial ledger for tracking multi-party contractor payouts, balances, and year-end audit trails. ([Source Code](https://github.com/formancehq/ledger))
 
 
 
