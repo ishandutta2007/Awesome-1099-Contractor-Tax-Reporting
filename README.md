@@ -29,6 +29,7 @@
 - [🚀 SaaS / Hosted Platforms](#-saas--hosted-platforms)
 - [✅ 1099 Compliance Checklist & Software Selection Guide](#-1099-compliance-checklist--software-selection-guide)
 - [🤝 Contributing](#-contributing)
+- [Star History](#star-history)
 - [📜 License](#-license)
 
 ---
@@ -138,6 +139,10 @@ The global tax management and compliance software sector is estimated at **$20B�
 ## 🤝 Contributing
 
 Contributions are welcome! Please ensure any added open-source repository or SaaS platform is actively maintained, directly supports 1099 contractor accounting, W-9 onboarding, invoicing, or tax filing workflows, and includes verified links, star badges, or pricing details.
+
+## Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-1099-Contractor-Tax-Reporting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-1099-Contractor-Tax-Reporting&type=date&legend=top-left)
 
 ## 📜 License
 
