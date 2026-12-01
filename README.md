@@ -26,6 +26,8 @@ A curated list of the best open-source 1099 contractor tax reporting tools, self
 
   - [Plain-Text Accounting & Ledger Tools](#plain-text-accounting--ledger-tools)
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [SaaS / Hosted Platforms](#saas--hosted-platforms)
 
 - [Contributing](#contributing)
@@ -129,6 +131,10 @@ A curated list of the best open-source 1099 contractor tax reporting tools, self
 ---
 
 
+
+## Sector Overview & Market Dynamics
+
+The global tax management and compliance software sector is estimated at **$20B–$25B** (projected to grow at ~10%–11% CAGR toward $50B+ over the next decade), with US 1099/W-9 contractor reporting emerging as a fast-expanding sub-segment fueled by remote/freelance hiring and lower IRS e-file thresholds. Market structure is **hybrid rather than winner-take-all**: broad accounting, payroll, and EOR workflows are **concentrated** among large ecosystems (Intuit, Stripe, Gusto, Deel, Rippling, Avalara), whereas standalone 1099 e-filing, W-9 automation, and TIN-matching remain **highly fragmented** across specialized point solutions.
 
 ## SaaS / Hosted Platforms
 
