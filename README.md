@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome 1099 Contractor Tax Reporting Banner" width="100%" />
+</p>
+
 # Awesome 1099 Contractor Tax Reporting [![Awesome](https://awesome.re)](https://awesome.re)
 
 **The definitive curated directory of open-source 1099 contractor tax reporting software, self-hosted accounting ERPs, W-9 collection workflows, and IRS-authorized 1099-NEC / 1099-MISC / 1099-K e-filing platforms.**
