@@ -4,6 +4,15 @@
 
 # 🧾 Awesome 1099 Contractor Tax Reporting [![Awesome](https://awesome.re)](https://awesome.re)
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-1099-Contractor-Tax-Reporting/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-1099-Contractor-Tax-Reporting?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-1099-Contractor-Tax-Reporting?style=flat-square&color=blue" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-1099-Contractor-Tax-Reporting/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="#-1099-compliance-checklist--software-selection-guide"><img src="https://img.shields.io/badge/IRS_Forms-1099--NEC_%7C_1099--MISC_%7C_W--9-0ea5e9?style=flat-square" alt="IRS Forms"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-1099-Contractor-Tax-Reporting/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-1099-Contractor-Tax-Reporting?style=flat-square&color=teal" alt="Last Commit"/></a>
+</p>
+
 **The definitive curated directory of open-source 1099 contractor tax reporting software, self-hosted accounting ERPs, W-9 collection workflows, and IRS-authorized 1099-NEC / 1099-MISC / 1099-K e-filing platforms.** 🌟
 
 > 💡 Looking to automate independent contractor onboarding, Form W-9 / W-8BEN digital signatures, IRS TIN matching, and year-end 1099 e-filing without vendor lock-in? Compare top GitHub open-source accounting suites, plain-text ledgers, PDF tax form libraries, and commercial SaaS platforms—complete with live GitHub star counts, verified starting prices, and free-tier limits.
