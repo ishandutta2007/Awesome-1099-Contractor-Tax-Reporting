@@ -30,6 +30,7 @@
 - [✅ 1099 Compliance Checklist & Software Selection Guide](#-1099-compliance-checklist--software-selection-guide)
 - [🤝 Contributing](#-contributing)
 - [Star History](#star-history)
+- [☕ Support](#-support)
 - [📜 License](#-license)
 
 ---
@@ -143,6 +144,16 @@ Contributions are welcome! Please ensure any added open-source repository or Saa
 ## Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-1099-Contractor-Tax-Reporting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-1099-Contractor-Tax-Reporting&type=date&legend=top-left)
+
+## ☕ Support
+
+Thank you for exploring **Awesome 1099 Contractor Tax Reporting**! 🙏 Your time, feedback, and contributions help keep this curated directory accurate and up to date for founders, accountants, and developers.
+
+If you found this list helpful, please consider:
+- ⭐ **Starring** this repository so others can discover it
+- 🍴 **Forking** and submitting pull requests with new open-source tools or updates
+- 📣 **Sharing** it with your team, finance community, or fellow builders
+- ☕ **[Buying me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and open-source work!
 
 ## 📜 License
 
