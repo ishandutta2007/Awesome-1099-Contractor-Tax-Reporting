@@ -16,7 +16,7 @@
 
 **The definitive curated directory of open-source 1099 contractor tax reporting software, self-hosted accounting ERPs, W-9 collection workflows, and IRS-authorized 1099-NEC / 1099-MISC / 1099-K e-filing platforms.** 🌟
 
-> 💡 Looking to automate independent contractor onboarding, Form W-9 / W-8BEN digital signatures, IRS TIN matching, and year-end 1099 e-filing without vendor lock-in? Compare top GitHub open-source accounting suites, plain-text ledgers, PDF tax form libraries, and commercial SaaS platforms—complete with live GitHub Stars_Counts, verified starting prices, and free-tier limits.
+> 💡 Looking to automate independent contractor onboarding, Form W-9 / W-8BEN digital signatures, IRS TIN matching, and year-end 1099 e-filing without vendor lock-in? Compare top GitHub open-source accounting suites, plain-text ledgers, PDF tax form libraries, and commercial SaaS platforms—complete with live GitHub_Stars_Counts, verified starting prices, and free-tier limits.
 
 ## 📑 Contents
 
